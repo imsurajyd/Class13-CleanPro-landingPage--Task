@@ -34,7 +34,7 @@ header {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background-image: url(./shirt.png);
+  background-image: url(./image/shirt.png);
   background-position: center;
   background-repeat: no-repeat;
 }
